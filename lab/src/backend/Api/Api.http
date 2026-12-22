@@ -1,0 +1,63 @@
+@baseUrl = http://localhost:5080
+
+### 全件一覧
+GET {{baseUrl}}/api/parts
+
+### 1件の確認
+GET {{baseUrl}}/api/parts/by-code?code=P-001
+
+### 新規登録（再送すると409）
+POST {{baseUrl}}/api/parts
+Content-Type: application/json
+
+{
+  "code": "P-004",
+  "name": "保護カバー",
+  "category": "機構部品"
+}
+
+### 名称・分類の変更
+PUT {{baseUrl}}/api/parts/by-code?code=P-004
+Content-Type: application/json
+
+{
+  "name": "保護カバー（大）",
+  "category": ""
+}
+
+### 必須入力エラー（400）
+POST {{baseUrl}}/api/parts
+Content-Type: application/json
+
+{
+  "code": "",
+  "name": "",
+  "category": ""
+}
+
+### 存在しない部品（404）
+GET {{baseUrl}}/api/parts/by-code?code=NOT-FOUND
+
+### 在庫照会（在庫記録がない部品のquantityはnull）
+GET {{baseUrl}}/api/inventory
+
+### 倉庫と棚を登録
+POST {{baseUrl}}/api/warehouses
+Content-Type: application/json
+
+{ "name": "第一倉庫" }
+
+###
+POST {{baseUrl}}/api/warehouses/1/shelves
+Content-Type: application/json
+
+{ "name": "A-1" }
+
+### 場所別在庫
+GET {{baseUrl}}/api/inventory/P-001/locations
+
+### 未割当から棚へ移動
+POST {{baseUrl}}/api/inventory/P-001/transfers
+Content-Type: application/json
+
+{ "sourceShelfId": null, "destinationShelfId": 1, "quantity": 1, "reason": "棚へ移動" }

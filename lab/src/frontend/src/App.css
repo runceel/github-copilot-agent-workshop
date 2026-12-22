@@ -1,0 +1,35 @@
+main { max-width: 880px; margin: 40px auto; padding: 0 24px; }
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.2rem; margin-top: 32px; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 12px 16px; border-bottom: 1px solid #ccd3db; text-align: left; }
+th { background: #e9eef4; white-space: nowrap; }
+fieldset { margin: 0; padding: 0; border: 0; max-width: 480px; }
+label { display: block; margin: 16px 0 6px; font-weight: 600; }
+input { box-sizing: border-box; width: 100%; padding: 10px; border: 1px solid #697583; border-radius: 4px; }
+select { box-sizing: border-box; width: 100%; padding: 10px; border: 1px solid #697583; border-radius: 4px; background: white; }
+input[readonly] { background: #e9eef4; }
+button { padding: 8px 18px; border: 1px solid #315c86; border-radius: 4px; background: #fff; color: #174b7a; cursor: pointer; }
+button[type=submit] { background: #175f9f; color: white; }
+button:disabled { opacity: .6; cursor: default; }
+button:focus-visible, input:focus-visible { outline: 3px solid #df8d00; outline-offset: 2px; }
+.actions { display: flex; gap: 12px; margin-top: 20px; }
+.hint { margin: 6px 0; color: #475569; font-size: .9rem; }
+.list-filters { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; align-items: end; max-width: 480px; margin-bottom: 12px; }
+.list-filters label { grid-column: 1 / -1; margin: 8px 0 0; }
+.list-filters button { justify-self: start; }
+.history-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) auto; gap: 8px 12px; align-items: end; max-width: 640px; margin-bottom: 12px; }
+.history-filters label { margin: 8px 0 0; }
+.history-filters button { justify-self: start; }
+.error, .message { padding: 12px; border-left: 4px solid; }
+.error { background: #fff0ef; color: #9c201b; }
+.message { background: #e8f4ec; color: #205936; }
+nav { margin-bottom: 8px; }
+a { color: #174b7a; }
+a:focus-visible { outline: 3px solid #df8d00; outline-offset: 2px; }
+.menu { list-style: none; margin: 24px 0; padding: 0; display: grid; gap: 16px; }
+.menu li { padding: 16px 20px; border: 1px solid #ccd3db; border-radius: 6px; background: white; }
+.menu a { display: block; font-size: 1.15rem; font-weight: 600; }
+.menu span { color: #475569; }
+.number { text-align: right; }

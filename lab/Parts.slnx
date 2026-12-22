@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/backend/">
+    <Project Path="src/backend/Api/Api.csproj" />
+  </Folder>
+  <Folder Name="/src/backend/Modules/" />
+  <Folder Name="/src/backend/Modules/Inventory/">
+    <Project Path="src/backend/Modules/Inventory/Inventory.Application/Inventory.Application.csproj" />
+    <Project Path="src/backend/Modules/Inventory/Inventory.Domain/Inventory.Domain.csproj" />
+    <Project Path="src/backend/Modules/Inventory/Inventory.Infrastructure/Inventory.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/backend/Modules/Parts/">
+    <Project Path="src/backend/Modules/Parts/Parts.Application/Parts.Application.csproj" />
+    <Project Path="src/backend/Modules/Parts/Parts.Contracts/Parts.Contracts.csproj" />
+    <Project Path="src/backend/Modules/Parts/Parts.Domain/Parts.Domain.csproj" />
+    <Project Path="src/backend/Modules/Parts/Parts.Infrastructure/Parts.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Api.Tests/Api.Tests.csproj" />
+  </Folder>
+</Solution>
